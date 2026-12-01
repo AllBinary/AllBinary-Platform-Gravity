@@ -1,0 +1,67 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input
+// jclass KeyUtil extends Object
+var KeyUtil__sinit = 0;
+func KeyUtil__clinit() {
+    if ((KeyUtil__sinit != 0)) {
+        return 0;
+    }
+    KeyUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+func KeyUtil__initFields(this) {
+    return 0;
+    return 0;
+}
+func KeyUtil__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    KeyUtil__initFields(this);
+    return 0;
+    return 0;
+}
+func KeyUtil__new_0() {
+    KeyUtil__clinit();
+    var this = jnew(jcid_KeyUtil, jsize_KeyUtil);
+    KeyUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func KeyUtil__s_isNormallyDisplayed_1__pI(p_keyCode) {
+    KeyUtil__clinit();
+    var l_keyCode = p_keyCode;
+    var jcont_N65655 = 0;
+    while (true) {
+        var jswitch_N65655 = l_keyCode;
+        if (((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((jswitch_N65655 == AwtKeyEvent__sget_VK_SPACE()) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_COMMA())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_MINUS())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_PERIOD())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_SLASH())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_0())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_1())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_2())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_3())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_4())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_5())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_6())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_7())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_8())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_9())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_SEMICOLON())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_EQUALS())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_A())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_B())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_C())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_D())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_E())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_F())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_G())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_H())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_I())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_J())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_K())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_L())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_M())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_N())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_O())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_P())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_Q())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_R())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_S())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_T())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_U())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_V())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_W())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_X())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_Y())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_Z())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_OPEN_BRACKET())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_BACK_SLASH())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_CLOSE_BRACKET())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD0())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD1())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD2())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD3())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD4())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD5())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD6())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD7())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD8())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD9())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_MULTIPLY())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_ADD())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_SEPARATER())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_SUBTRACT())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_DECIMAL())) ? true : (jswitch_N65655 == AwtKeyEvent__sget_VK_DIVIDE()))) {
+            return 1;
+        } else {
+            return 0;
+        }
+        break;
+    }
+    return 0;
+    return 0;
+}
+

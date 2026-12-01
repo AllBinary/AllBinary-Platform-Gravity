@@ -1,0 +1,73 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2011 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.content
+// jclass NotificationBuilder extends Object
+var NotificationBuilder__sinit = 0;
+var NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER = 0;
+func NotificationBuilder__sget_NULL_NOTIFICATION_BUILDER() {
+    NotificationBuilder__clinit();
+    return NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER;
+    return 0;
+}
+func NotificationBuilder__sset_NULL_NOTIFICATION_BUILDER(v) {
+    NotificationBuilder__clinit();
+    NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER = v;
+    return v;
+    return 0;
+}
+func NotificationBuilder__clinit() {
+    if ((NotificationBuilder__sinit != 0)) {
+        return 0;
+    }
+    NotificationBuilder__sinit = 1;
+    Object__clinit();
+    NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER = NotificationBuilder__new_0();
+    return 0;
+    return 0;
+}
+func NotificationBuilder__initFields(this) {
+    return 0;
+    return 0;
+}
+func NotificationBuilder__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return NotificationBuilder__initFields(this);
+    return 0;
+}
+func NotificationBuilder__new_0() {
+    NotificationBuilder__clinit();
+    var this = jnew(jcid_NotificationBuilder, jsize_NotificationBuilder);
+    NotificationBuilder__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func NotificationBuilder__m_build_5__pOOSOO(this, p_context, p_command, p_message, p_integer, p_pendingIntent) {
+    var l_context = p_context;
+    var l_command = p_command;
+    var l_message = p_message;
+    var l_integer = p_integer;
+    var l_pendingIntent = p_pendingIntent;
+    return NullParcelable__sget_NULL_PARCELABLE();
+    return 0;
+    return 0;
+}
+

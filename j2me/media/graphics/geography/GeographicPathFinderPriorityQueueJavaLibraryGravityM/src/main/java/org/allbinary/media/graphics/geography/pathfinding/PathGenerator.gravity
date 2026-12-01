@@ -1,0 +1,159 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.graphics.geography.pathfinding
+// jclass PathGenerator extends Object implements PathGeneratorInterface
+var PathGenerator__sinit = 0;
+var PathGenerator__sv_SINGLETON = 0;
+func PathGenerator__sget_SINGLETON() {
+    PathGenerator__clinit();
+    return PathGenerator__sv_SINGLETON;
+    return 0;
+}
+func PathGenerator__sset_SINGLETON(v) {
+    PathGenerator__clinit();
+    PathGenerator__sv_SINGLETON = v;
+    return v;
+    return 0;
+}
+func PathGenerator__clinit() {
+    if ((PathGenerator__sinit != 0)) {
+        return 0;
+    }
+    PathGenerator__sinit = 1;
+    Object__clinit();
+    PathGenerator__sv_SINGLETON = PathGenerator__new_0();
+    return 0;
+    return 0;
+}
+func PathGenerator__initFields(this) {
+    return 0;
+    return 0;
+}
+func PathGenerator__s_getInstance_0() {
+    PathGenerator__clinit();
+    return PathGenerator__sget_SINGLETON();
+    return 0;
+    return 0;
+}
+func PathGenerator__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PathGenerator__initFields(this);
+    return 0;
+    return 0;
+}
+func PathGenerator__new_0() {
+    PathGenerator__clinit();
+    var this = jnew(jcid_PathGenerator, jsize_PathGenerator);
+    PathGenerator__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func PathGenerator__m_init_2__pOI(this, p_geographicMapInterface, p_totalPaths) {
+    var l_geographicMapInterface = p_geographicMapInterface;
+    var l_totalPaths = p_totalPaths;
+    return 0;
+    return 0;
+}
+func PathGenerator__m_getInstanceNoCache_3__pOOI(this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths) {
+    var l_geographicMapInterface = p_geographicMapInterface;
+    var l_pathFindingInfo = p_pathFindingInfo;
+    var l_totalPaths = p_totalPaths;
+    var l_geographicMapCellPositionBasicArrayList = jm_create_3__hOOI(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return l_geographicMapCellPositionBasicArrayList;
+    return 0;
+    return 0;
+}
+func PathGenerator__m_createList_4__pOOOI(this, p_geographicMapInterface, p_geographicMapCellHistory, p_pathFindingInfo, p_totalPaths) {
+    var l_geographicMapInterface = p_geographicMapInterface;
+    var l_geographicMapCellHistory = p_geographicMapCellHistory;
+    var l_pathFindingInfo = p_pathFindingInfo;
+    var l_totalPaths = p_totalPaths;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func PathGenerator__m_create_3__pOOI(this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths) {
+    var l_geographicMapInterface = p_geographicMapInterface;
+    var l_pathFindingInfo = p_pathFindingInfo;
+    var l_totalPaths = p_totalPaths;
+    var l_startPathFindingNodeList = jm_getStartPathFindingNodeList_0(l_pathFindingInfo);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_endPathFindingNodeList = jm_getEndPathFindingNodeList_0(l_pathFindingInfo);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_geographicPathFinderInterface = jm_getPathFinder_0(l_pathFindingInfo);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_geographicMapCellPositionBasicArrayList = jm_searchTotalPath_3__hOOI(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return l_geographicMapCellPositionBasicArrayList;
+    return 0;
+    return 0;
+}
+func PathGenerator__m_createN_4__pOOIO(this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths, p_multipassState) {
+    var l_geographicMapInterface = p_geographicMapInterface;
+    var l_pathFindingInfo = p_pathFindingInfo;
+    var l_totalPaths = p_totalPaths;
+    var l_multipassState = p_multipassState;
+    var l_startPathFindingNodeList = jm_getStartPathFindingNodeList_0(l_pathFindingInfo);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_endPathFindingNodeList = jm_getEndPathFindingNodeList_0(l_pathFindingInfo);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_geographicPathFinderInterface = jm_getPathFinder_0(l_pathFindingInfo);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_geographicMapCellPositionBasicArrayList = jm_searchTotalPathN_4__hOOIO(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return l_geographicMapCellPositionBasicArrayList;
+    return 0;
+    return 0;
+}
+func PathGenerator__m_isValid_2__pOO(this, p_pathList, p_geographicMapCellHistory) {
+    var l_pathList = p_pathList;
+    var l_geographicMapCellHistory = p_geographicMapCellHistory;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

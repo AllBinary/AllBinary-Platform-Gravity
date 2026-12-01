@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMGravity</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMGravity</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryGravityM</module>
+        <module>../TempBaseJavaLibraryGravityM</module>
+        
+        <module>../../allbinary_src/LogGravityM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcGravityM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryGravityM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryGravityM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryGravityM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryGravityM</module>
+
+        <module>../ExceptionHTMLJavaLibraryGravityM</module>
+        <module>../J2MEExceptionLibraryGravityM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryGravityM</module>
+        <module>../J2MEUtilJavaLibraryGravityM</module>
+        <module>../J2MEColorJavaLibraryGravityM</module>
+        <module>../EventJ2MELibraryGravityM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryGravityM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryGravityM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryGravityM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryGravityM</module>-->
+        <module>../logging/LoggingNoneGravityM</module>
+        <module>../logging/LoggingJ2MEAllGravityM</module>
+        <module>../logging/LoggingJ2MEExceptionGravityM</module>
+        <!--<module>../logging/LoggingAndroidAllGravityM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionGravityM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryGravityM</module>
+        
+        <module>../lib/BaseMathLibraryGravityM</module>
+        <module>../lib/BasicMathLibraryGravityM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryGravityM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryGravityM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryGravityM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryGravityM</module>
+        <module>../time/TimeJavaLibraryGravityM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryGravityM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryGravityM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryGravityM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryGravityM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryGravityM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOGravityM</module>
+
+        <module>../lib/TrigBaseLibraryGravityM</module>
+
+    </modules>
+
+</project>
+

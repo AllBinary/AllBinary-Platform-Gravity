@@ -1,0 +1,88 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.physics.acceleration
+// jclass GravityUtil extends Object
+// jfield GravityUtil GAME_GRAVITY_VELOCITY MAX_GAME_VELOCITY
+var GravityUtil__sinit = 0;
+var GravityUtil__sv_instance = 0;
+func GravityUtil__sget_instance() {
+    GravityUtil__clinit();
+    return GravityUtil__sv_instance;
+    return 0;
+}
+func GravityUtil__sset_instance(v) {
+    GravityUtil__clinit();
+    GravityUtil__sv_instance = v;
+    return v;
+    return 0;
+}
+func GravityUtil__clinit() {
+    if ((GravityUtil__sinit != 0)) {
+        return 0;
+    }
+    GravityUtil__sinit = 1;
+    Object__clinit();
+    GravityUtil__sv_instance = GravityUtil__new_0();
+    return 0;
+    return 0;
+}
+func GravityUtil__initFields(this) {
+    GravityUtil__uset_GAME_GRAVITY_VELOCITY(this, 1800);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GravityUtil__uset_MAX_GAME_VELOCITY(this, 18000);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func GravityUtil__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return GravityUtil__initFields(this);
+    return 0;
+}
+func GravityUtil__new_0() {
+    GravityUtil__clinit();
+    var this = jnew(jcid_GravityUtil, jsize_GravityUtil);
+    GravityUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func GravityUtil__s_getInstance_0() {
+    GravityUtil__clinit();
+    return GravityUtil__sget_instance();
+    return 0;
+    return 0;
+}
+func GravityUtil__m_process_2__pOI(this, p_velocityProperties, p_customGravity) {
+    var l_velocityProperties = p_velocityProperties;
+    var l_customGravity = p_customGravity;
+    jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

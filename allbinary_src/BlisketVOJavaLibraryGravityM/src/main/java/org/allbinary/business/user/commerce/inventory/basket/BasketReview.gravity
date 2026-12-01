@@ -1,0 +1,299 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.inventory.basket
+// jclass BasketReview extends Object
+// jfield BasketReview items
+var BasketReview__sinit = 0;
+func BasketReview__clinit() {
+    if ((BasketReview__sinit != 0)) {
+        return 0;
+    }
+    BasketReview__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+func BasketReview__initFields(this) {
+    BasketReview__uset_items(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func BasketReview__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasketReview__initFields(this);
+    return 0;
+    return 0;
+}
+func BasketReview__new_0() {
+    BasketReview__clinit();
+    var this = jnew(jcid_BasketReview, jsize_BasketReview);
+    BasketReview__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func BasketReview__m_isValid_0(this) {
+    return 1;
+    return 0;
+    return 0;
+}
+func BasketReview__m_addItem_1__pO(this, p_item) {
+    var l_item = p_item;
+    jm_add_1__hO(BasketReview__uget_items(this), l_item);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func BasketReview__m_getItems_0(this) {
+    return BasketReview__uget_items(this);
+    return 0;
+    return 0;
+}
+func BasketReview__m_removeItem_1__pS(this, p_id) {
+    var l_id = p_id;
+    var l_itemArray = jm_toArray_0(BasketReview__uget_items(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_size = jr_alen(l_itemArray);
+    {
+        var l_index = 0;
+        var jfirst_N72493 = 1;
+        while (true) {
+            if ((!(jfirst_N72493 != 0))) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N72493 = 0;
+            if ((!(((l_index < l_size) ? 1 : 0) != 0))) {
+                break;
+            }
+            var l_item = jr_aget(l_itemArray, l_index);
+            if ((jexc != 0)) {
+                break;
+            }
+            if ((((jm_compareTo_1__hS(jm_getId_0(l_item), l_id) == 0) ? 1 : 0) != 0)) {
+                jm_remove_1__hO(BasketReview__uget_items(this), l_item);
+                if ((jexc != 0)) {
+                    break;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func BasketReview__m_adjustItem_2__pSS(this, p_id, p_num) {
+    var l_id = p_id;
+    var l_num = p_num;
+    var l_itemArray = jm_toArray_0(BasketReview__uget_items(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_size = jr_alen(l_itemArray);
+    {
+        var l_index = 0;
+        var jfirst_N72864 = 1;
+        while (true) {
+            if ((!(jfirst_N72864 != 0))) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N72864 = 0;
+            if ((!(((l_index < l_size) ? 1 : 0) != 0))) {
+                break;
+            }
+            var l_item = jr_aget(l_itemArray, l_index);
+            if ((jexc != 0)) {
+                break;
+            }
+            if ((((jm_compareTo_1__hS(jm_getId_0(l_item), l_id) == 0) ? 1 : 0) != 0)) {
+                jm_setNumber_1__hS(l_item, l_num);
+                if ((jexc != 0)) {
+                    break;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func BasketReview__m_getTotalWeight_0(this) {
+    var l_weightFloat = 0.0;
+    var l_itemArray = jm_toArray_0(BasketReview__uget_items(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_size = jr_alen(l_itemArray);
+    {
+        var l_index = 0;
+        var jfirst_N73276 = 1;
+        while (true) {
+            if ((!(jfirst_N73276 != 0))) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N73276 = 0;
+            if ((!(((l_index < l_size) ? 1 : 0) != 0))) {
+                break;
+            }
+            var l_item = jr_aget(l_itemArray, l_index);
+            if ((jexc != 0)) {
+                break;
+            }
+            l_weightFloat = jr_f32((Float(l_weightFloat) + Float(jm_floatValue_0(Float__new_1(jm_getWeight_0(l_item))))));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return jm_toString_0(Float__new_1(l_weightFloat));
+    return 0;
+    return 0;
+}
+func BasketReview__m_getNumberOfItems_0(this) {
+    return Integer__new_1(jm_size_0(BasketReview__uget_items(this)));
+    return 0;
+    return 0;
+}
+func BasketReview__m_getIds_0(this) {
+    var l_idSet = HashSet__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_itemArray = jm_toArray_0(BasketReview__uget_items(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_size = jr_alen(l_itemArray);
+    {
+        var l_index = 0;
+        var jfirst_N73741 = 1;
+        while (true) {
+            if ((!(jfirst_N73741 != 0))) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N73741 = 0;
+            if ((!(((l_index < l_size) ? 1 : 0) != 0))) {
+                break;
+            }
+            var l_item = jr_aget(l_itemArray, l_index);
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_add_1__hS(l_idSet, jm_getId_0(l_item));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return l_idSet;
+    return 0;
+    return 0;
+}
+func BasketReview__m_getNumberOf_1__pS(this, p_id) {
+    var l_id = p_id;
+    var l_itemArray = jm_toArray_0(BasketReview__uget_items(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_size = jr_alen(l_itemArray);
+    {
+        var l_index = 0;
+        var jfirst_N74071 = 1;
+        while (true) {
+            if ((!(jfirst_N74071 != 0))) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N74071 = 0;
+            if ((!(((l_index < l_size) ? 1 : 0) != 0))) {
+                break;
+            }
+            var l_item = jr_aget(l_itemArray, l_index);
+            if ((jexc != 0)) {
+                break;
+            }
+            if ((((jm_compareTo_1__hS(jm_getId_0(l_item), l_id) == 0) ? 1 : 0) != 0)) {
+                return Integer__new_1(jm_getNumber_0(l_item));
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return Integer__new_1(0);
+    return 0;
+    return 0;
+}
+func BasketReview__m_toXmlNode_1__pO(this, p_document) {
+    var l_document = p_document;
+    var l_node = jm_createElement_1__hS(l_document, BasketData__sget_BASKET());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_itemArray = jm_toArray_0(BasketReview__uget_items(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_size = jr_alen(l_itemArray);
+    {
+        var l_index = 0;
+        var jfirst_N74533 = 1;
+        while (true) {
+            if ((!(jfirst_N74533 != 0))) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N74533 = 0;
+            if ((!(((l_index < l_size) ? 1 : 0) != 0))) {
+                break;
+            }
+            var l_item = jr_aget(l_itemArray, l_index);
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(ItemView__new_2(l_item, BasicArrayListD__new_0()), l_document));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return l_node;
+    return 0;
+    return 0;
+}
+

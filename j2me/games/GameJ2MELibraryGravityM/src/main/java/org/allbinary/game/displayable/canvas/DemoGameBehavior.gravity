@@ -1,0 +1,145 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.displayable.canvas
+// jclass DemoGameBehavior extends Object
+// jfield DemoGameBehavior logUtil
+var DemoGameBehavior__sinit = 0;
+var DemoGameBehavior__sv_instance = 0;
+func DemoGameBehavior__sget_instance() {
+    DemoGameBehavior__clinit();
+    return DemoGameBehavior__sv_instance;
+    return 0;
+}
+func DemoGameBehavior__sset_instance(v) {
+    DemoGameBehavior__clinit();
+    DemoGameBehavior__sv_instance = v;
+    return v;
+    return 0;
+}
+func DemoGameBehavior__clinit() {
+    if ((DemoGameBehavior__sinit != 0)) {
+        return 0;
+    }
+    DemoGameBehavior__sinit = 1;
+    Object__clinit();
+    DemoGameBehavior__sv_instance = DemoGameBehavior__new_0();
+    return 0;
+    return 0;
+}
+func DemoGameBehavior__initFields(this) {
+    DemoGameBehavior__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func DemoGameBehavior__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return DemoGameBehavior__initFields(this);
+    return 0;
+}
+func DemoGameBehavior__new_0() {
+    DemoGameBehavior__clinit();
+    var this = jnew(jcid_DemoGameBehavior, jsize_DemoGameBehavior);
+    DemoGameBehavior__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func DemoGameBehavior__s_getInstance_0() {
+    DemoGameBehavior__clinit();
+    return DemoGameBehavior__sget_instance();
+    return 0;
+    return 0;
+}
+func DemoGameBehavior__m_init_0(this) {
+    return 0;
+    return 0;
+}
+func DemoGameBehavior__m_pause_1__pO(this, p_allBinaryGameCanvas) {
+    var l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    return 0;
+    return 0;
+}
+func DemoGameBehavior__m_unPause_1__pO(this, p_allBinaryGameCanvas) {
+    var l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    return 0;
+    return 0;
+}
+func DemoGameBehavior__m_updateTouch_1__pO(this, p_allBinaryGameCanvas) {
+    var l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    return 0;
+    return 0;
+}
+func DemoGameBehavior__m_updateScreenButtonPaintable_1__pO(this, p_allBinaryGameCanvas) {
+    var l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    jm_setTouchPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func DemoGameBehavior__m_setGameState_1__pO(this, p_allBinaryGameCanvas) {
+    var l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    return 0;
+    return 0;
+}
+func DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO(this, p_allBinaryGameCanvas) {
+    var l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    return 0;
+    return 0;
+}
+func DemoGameBehavior__m_updateEndGameProcessor_1__pO(this, p_allBinaryGameCanvas) {
+    var l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    return 0;
+    return 0;
+}
+func DemoGameBehavior__m_buildGame_1__pO(this, p_allBinaryGameCanvas) {
+    var l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    return 0;
+    return 0;
+}
+func DemoGameBehavior__m_run_1__pO(this, p_allBinaryGameCanvas) {
+    var l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    var l_commonStrings = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(DemoGameBehavior__uget_logUtil(this), jm_toString_0(jgetf_BOT(GameTypeFactory__s_getInstance_0())), this, jgetf_RUN(l_commonStrings));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func DemoGameBehavior__m_setHighScore_6__pOOSLZZ(this, p_abeClientInformation, p_allBinaryGameCanvas, p_name, p_score, p_autoSubmit, p_isLast) {
+    var l_abeClientInformation = p_abeClientInformation;
+    var l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    var l_name = p_name;
+    var l_score = p_score;
+    var l_autoSubmit = p_autoSubmit;
+    var l_isLast = p_isLast;
+    return 0;
+    return 0;
+}
+

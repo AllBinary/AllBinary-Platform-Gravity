@@ -1,0 +1,121 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.behavior.topview.placement
+// jclass AllAnimationsEverywhereTileMapPlacementVisitor extends TileMapPlacementVisitor
+var AllAnimationsEverywhereTileMapPlacementVisitor__sinit = 0;
+func AllAnimationsEverywhereTileMapPlacementVisitor__clinit() {
+    if ((AllAnimationsEverywhereTileMapPlacementVisitor__sinit != 0)) {
+        return 0;
+    }
+    AllAnimationsEverywhereTileMapPlacementVisitor__sinit = 1;
+    TileMapPlacementVisitor__clinit();
+    return 0;
+    return 0;
+}
+func AllAnimationsEverywhereTileMapPlacementVisitor__initFields(this) {
+    return 0;
+    return 0;
+}
+func AllAnimationsEverywhereTileMapPlacementVisitor__init_0(this) {
+    TileMapPlacementVisitor__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return AllAnimationsEverywhereTileMapPlacementVisitor__initFields(this);
+    return 0;
+}
+func AllAnimationsEverywhereTileMapPlacementVisitor__new_0() {
+    AllAnimationsEverywhereTileMapPlacementVisitor__clinit();
+    var this = jnew(jcid_AllAnimationsEverywhereTileMapPlacementVisitor, jsize_AllAnimationsEverywhereTileMapPlacementVisitor);
+    AllAnimationsEverywhereTileMapPlacementVisitor__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(this, p_lastMap, p_mapData) {
+    var l_lastMap = p_lastMap;
+    var l_mapData = p_mapData;
+    var l_size = jr_alen(l_mapData);
+    var l_size2 = ji((jr_alen(jr_aget(l_mapData, 0)) - 7));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    {
+        var l_index = 0;
+        var jfirst_N67621 = 1;
+        while (true) {
+            if ((!(jfirst_N67621 != 0))) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N67621 = 0;
+            if ((!(((l_index < l_size) ? 1 : 0) != 0))) {
+                break;
+            }
+            {
+                var l_index2 = 0;
+                var jfirst_N67629 = 1;
+                while (true) {
+                    if ((!(jfirst_N67629 != 0))) {
+                        l_index2 = ji((l_index2 + 7));
+                    }
+                    jfirst_N67629 = 0;
+                    if ((!(((l_index2 < l_size2) ? 1 : 0) != 0))) {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), l_index2, 1);
+                    if ((jexc != 0)) {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 + 1)), 17);
+                    if ((jexc != 0)) {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 + 2)), 33);
+                    if ((jexc != 0)) {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 + 3)), 49);
+                    if ((jexc != 0)) {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 + 4)), 65);
+                    if ((jexc != 0)) {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 + 5)), 81);
+                    if ((jexc != 0)) {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 + 6)), 97);
+                    if ((jexc != 0)) {
+                        break;
+                    }
+                }
+            }
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

@@ -1,0 +1,144 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2006 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer.geological.resources
+// jclass GeologicalResourceInfoHudPaintable extends WaypointInfoHudPaintable
+// jfield GeologicalResourceInfoHudPaintable keyvalueDrawString fontHeight
+var GeologicalResourceInfoHudPaintable__sinit = 0;
+var GeologicalResourceInfoHudPaintable__sv_RESOURCES = 0;
+func GeologicalResourceInfoHudPaintable__sget_RESOURCES() {
+    GeologicalResourceInfoHudPaintable__clinit();
+    return GeologicalResourceInfoHudPaintable__sv_RESOURCES;
+    return 0;
+}
+func GeologicalResourceInfoHudPaintable__sset_RESOURCES(v) {
+    GeologicalResourceInfoHudPaintable__clinit();
+    GeologicalResourceInfoHudPaintable__sv_RESOURCES = v;
+    return v;
+    return 0;
+}
+func GeologicalResourceInfoHudPaintable__clinit() {
+    if ((GeologicalResourceInfoHudPaintable__sinit != 0)) {
+        return 0;
+    }
+    GeologicalResourceInfoHudPaintable__sinit = 1;
+    WaypointInfoHudPaintable__clinit();
+    GeologicalResourceInfoHudPaintable__sv_RESOURCES = jr_str(jr_lit("jls_0784bbf9afa4d3d5"));
+    return 0;
+    return 0;
+}
+func GeologicalResourceInfoHudPaintable__initFields(this) {
+    GeologicalResourceInfoHudPaintable__uset_fontHeight(this, 0);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func GeologicalResourceInfoHudPaintable__init_0(this) {
+    WaypointInfoHudPaintable__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GeologicalResourceInfoHudPaintable__initFields(this);
+    GeologicalResourceInfoHudPaintable__uset_keyvalueDrawString(this, KeyValueDrawCharArray__new_2(GeologicalResourceInfoHudPaintable__sget_RESOURCES(), GeologicalResourceInfoHudPaintable__uget_textX(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func GeologicalResourceInfoHudPaintable__new_0() {
+    GeologicalResourceInfoHudPaintable__clinit();
+    var this = jnew(jcid_GeologicalResourceInfoHudPaintable, jsize_GeologicalResourceInfoHudPaintable);
+    GeologicalResourceInfoHudPaintable__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO(this, p_graphics) {
+    var l_graphics = p_graphics;
+    WaypointInfoHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_font = jm_getFont_0(l_graphics);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GeologicalResourceInfoHudPaintable__uset_fontHeight(this, (ji((2 * jm_getHeight_0(l_font)))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(this) {
+    WaypointInfoHudPaintable__m_updateSelectionInfo_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_rtsLayer = GeologicalResourceInfoHudPaintable__uget_rtsLayerP(this);
+    var l_list = jm_getOccupyingGeographicMapCellPositionList_0(jgetf_geographicMapCellPositionAreaBase(l_rtsLayer));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_total = 0;
+    {
+        var l_index = [jm_size_0(l_list)];
+        var jfirst_N77123 = 1;
+        while (true) {
+            jfirst_N77123 = 0;
+            if ((!(((jr_predec(l_index) >= 0) ? 1 : 0) != 0))) {
+                break;
+            }
+            var l_geographicMapCellPosition = jm_get_1__hI(l_list, l_index[0]);
+            if ((jexc != 0)) {
+                break;
+            }
+            l_total = ji((l_total + jm_getTotal_0(jm_getGeologicalResource_0(l_geographicMapCellPosition))));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_update_2__hUI(GeologicalResourceInfoHudPaintable__uget_keyvalueDrawString(this), jm_getCharArray_1__hI(jm_getPrimitiveLongUtil_0(this), l_total), jm_getCurrentTotalDigits_0(jm_getPrimitiveLongUtil_0(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func GeologicalResourceInfoHudPaintable__m_paint_1__pO(this, p_graphics) {
+    var l_graphics = p_graphics;
+    WaypointInfoHudPaintable__m_paint_1__hO(this, l_graphics);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_paint_2__hOU(GeologicalResourceInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, (ji((GeologicalResourceInfoHudPaintable__uget_y(this) + GeologicalResourceInfoHudPaintable__uget_fontHeight(this)))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_0784bbf9afa4d3d5"] = [82, 101, 115, 111, 117, 114, 99, 101, 115, 58, 32];
+

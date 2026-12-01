@@ -1,0 +1,147 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2006 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer
+// jclass TiledLayerUtil extends Object
+var TiledLayerUtil__sinit = 0;
+var TiledLayerUtil__sv_instance = 0;
+func TiledLayerUtil__sget_instance() {
+    TiledLayerUtil__clinit();
+    return TiledLayerUtil__sv_instance;
+    return 0;
+}
+func TiledLayerUtil__sset_instance(v) {
+    TiledLayerUtil__clinit();
+    TiledLayerUtil__sv_instance = v;
+    return v;
+    return 0;
+}
+func TiledLayerUtil__clinit() {
+    if ((TiledLayerUtil__sinit != 0)) {
+        return 0;
+    }
+    TiledLayerUtil__sinit = 1;
+    Object__clinit();
+    TiledLayerUtil__sv_instance = TiledLayerUtil__new_0();
+    return 0;
+    return 0;
+}
+func TiledLayerUtil__initFields(this) {
+    return 0;
+    return 0;
+}
+func TiledLayerUtil__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return TiledLayerUtil__initFields(this);
+    return 0;
+}
+func TiledLayerUtil__new_0() {
+    TiledLayerUtil__clinit();
+    var this = jnew(jcid_TiledLayerUtil, jsize_TiledLayerUtil);
+    TiledLayerUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func TiledLayerUtil__s_getInstance_0() {
+    TiledLayerUtil__clinit();
+    return TiledLayerUtil__sget_instance();
+    return 0;
+    return 0;
+}
+func TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII(this, p_terrainTiledLayer, p_x, p_width, p_mapBorderBufferWidth) {
+    var l_terrainTiledLayer = p_terrainTiledLayer;
+    var l_x = p_x;
+    var l_width = p_width;
+    var l_mapBorderBufferWidth = p_mapBorderBufferWidth;
+    var l_newX = l_x;
+    var l_maxRight = ji((ji((jm_getWidth_0(l_terrainTiledLayer) - l_width)) - l_mapBorderBufferWidth));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if ((((ji((l_x + l_width)) > l_maxRight) ? 1 : 0) != 0)) {
+        l_newX = l_maxRight;
+    }
+    if ((((l_x < l_mapBorderBufferWidth) ? 1 : 0) != 0)) {
+        l_newX = l_mapBorderBufferWidth;
+    }
+    return l_newX;
+    return 0;
+    return 0;
+}
+func TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII(this, p_terrainTiledLayer, p_y, p_height, p_mapBorderBufferHeight) {
+    var l_terrainTiledLayer = p_terrainTiledLayer;
+    var l_y = p_y;
+    var l_height = p_height;
+    var l_mapBorderBufferHeight = p_mapBorderBufferHeight;
+    var l_newY = l_y;
+    var l_maxBottom = ji((ji((jm_getHeight_0(l_terrainTiledLayer) - l_height)) - l_mapBorderBufferHeight));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if ((((ji((l_y + l_height)) > l_maxBottom) ? 1 : 0) != 0)) {
+        l_newY = l_maxBottom;
+    }
+    if ((((l_y < l_mapBorderBufferHeight) ? 1 : 0) != 0)) {
+        l_newY = l_mapBorderBufferHeight;
+    }
+    return l_newY;
+    return 0;
+    return 0;
+}
+func TiledLayerUtil__m_keepOnMapX_3__pOII(this, p_terrainTiledLayer, p_x, p_width) {
+    var l_terrainTiledLayer = p_terrainTiledLayer;
+    var l_x = p_x;
+    var l_width = p_width;
+    var l_newX = l_x;
+    var l_maxRight = ji((jm_getWidth_0(l_terrainTiledLayer) - l_width));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if ((((l_x >= l_maxRight) ? 1 : 0) != 0)) {
+        l_newX = l_maxRight;
+    }
+    if ((((l_x < 0) ? 1 : 0) != 0)) {
+        l_newX = 0;
+    }
+    return l_newX;
+    return 0;
+    return 0;
+}
+func TiledLayerUtil__m_keepOnMapY_3__pOII(this, p_terrainTiledLayer, p_y, p_height) {
+    var l_terrainTiledLayer = p_terrainTiledLayer;
+    var l_y = p_y;
+    var l_height = p_height;
+    var l_newY = l_y;
+    var l_maxBottom = ji((jm_getHeight_0(l_terrainTiledLayer) - l_height));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if ((((l_y >= l_maxBottom) ? 1 : 0) != 0)) {
+        l_newY = l_maxBottom;
+    }
+    if ((((l_y < 0) ? 1 : 0) != 0)) {
+        l_newY = 0;
+    }
+    return l_newY;
+    return 0;
+    return 0;
+}
+

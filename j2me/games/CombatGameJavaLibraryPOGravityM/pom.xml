@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMGravity</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMGravity</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryGravityM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryGravityM</module>
+
+        <module>../../../physics/MovementJavaLibraryGravityM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryGravityM</module>
+        <module>../../games/PickupGameJavaLibraryGravityM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryGravityM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryGravityM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryGravityM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryGravityM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryGravityM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryGravityM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryGravityM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryGravityM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryGravityM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryGravityM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryGravityM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryGravityM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryGravityM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryGravityM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryGravityM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryGravityM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryGravityM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryGravityM</module>
+        <module>../../games/CollisionLibraryGravityM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryGravityM</module>
+
+        <module>../../games/PickupLayerJavaLibraryGravityM</module>
+
+        <module>../../games/DamageGameJavaLibraryGravityM</module>
+        <module>../../games/DropJavaLibraryGravityM</module>
+        <module>../../games/WeaponLayerJavaLibraryGravityM</module>
+
+        <module>../../games/CombatGameJavaLibraryGravityM</module>
+        <module>../../games/LifeJavaLibraryGravityM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryGravityM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryGravityM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryGravityM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryGravityM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryGravityM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryGravityM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryGravityM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryGravityM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackGravityP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workgravity/j2me/games/strategy/rts/RTSGameJavaLibraryGravityP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryGravityP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryGravityM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryGravityM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryGravityM</module>
+
+        <module>../../input/TrackingEventJavaLibraryGravityM</module>
+        <module>../../../game/behavior/BehaviorLibraryGravityP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryGravityP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryGravityM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryGravityM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryGravityM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryGravityM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

@@ -1,0 +1,76 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.dhtml.html
+// jclass HtmlTags extends Object
+// jfield HtmlTags htmlTagVector
+var HtmlTags__sinit = 0;
+func HtmlTags__clinit() {
+    if ((HtmlTags__sinit != 0)) {
+        return 0;
+    }
+    HtmlTags__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+func HtmlTags__initFields(this) {
+    return 0;
+    return 0;
+}
+func HtmlTags__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlTags__initFields(this);
+    HtmlTags__uset_htmlTagVector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func HtmlTags__new_0() {
+    HtmlTags__clinit();
+    var this = jnew(jcid_HtmlTags, jsize_HtmlTags);
+    HtmlTags__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func HtmlTags__m_get_1__pI(this, p_index) {
+    var l_index = p_index;
+    return jm_get_1__hI(HtmlTags__uget_htmlTagVector(this), l_index);
+    return 0;
+    return 0;
+}
+func HtmlTags__m_add_1__pO(this, p_htmlTag) {
+    var l_htmlTag = p_htmlTag;
+    jm_add_1__hO(HtmlTags__uget_htmlTagVector(this), l_htmlTag);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func HtmlTags__m_size_0(this) {
+    return jm_size_0(HtmlTags__uget_htmlTagVector(this));
+    return 0;
+    return 0;
+}
+

@@ -1,0 +1,55 @@
+// Generated Code Do Not Modify
+// jpackage javax.microedition.lcdui
+// jclass NullCommandListener extends Object implements CommandListener
+var NullCommandListener__sinit = 0;
+var NullCommandListener__sv_NULL_COMMAND_LISTENER = 0;
+func NullCommandListener__sget_NULL_COMMAND_LISTENER() {
+    NullCommandListener__clinit();
+    return NullCommandListener__sv_NULL_COMMAND_LISTENER;
+    return 0;
+}
+func NullCommandListener__sset_NULL_COMMAND_LISTENER(v) {
+    NullCommandListener__clinit();
+    NullCommandListener__sv_NULL_COMMAND_LISTENER = v;
+    return v;
+    return 0;
+}
+func NullCommandListener__clinit() {
+    if ((NullCommandListener__sinit != 0)) {
+        return 0;
+    }
+    NullCommandListener__sinit = 1;
+    Object__clinit();
+    NullCommandListener__sv_NULL_COMMAND_LISTENER = NullCommandListener__new_0();
+    return 0;
+    return 0;
+}
+func NullCommandListener__initFields(this) {
+    return 0;
+    return 0;
+}
+func NullCommandListener__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return NullCommandListener__initFields(this);
+    return 0;
+}
+func NullCommandListener__new_0() {
+    NullCommandListener__clinit();
+    var this = jnew(jcid_NullCommandListener, jsize_NullCommandListener);
+    NullCommandListener__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func NullCommandListener__m_commandAction_2__pOO(this, p_c, p_d) {
+    var l_c = p_c;
+    var l_d = p_d;
+    return 0;
+    return 0;
+}
+

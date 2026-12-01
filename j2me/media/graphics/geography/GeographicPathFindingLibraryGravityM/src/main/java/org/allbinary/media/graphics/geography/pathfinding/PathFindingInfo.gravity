@@ -1,0 +1,119 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.graphics.geography.pathfinding
+// jclass PathFindingInfo extends Object implements PathFindingInfoInterface
+// jfield PathFindingInfo pathFinder startPathFindingNodeList endPathFindingNodeList pathFindingNodeCostInfoFactoryInterface
+var PathFindingInfo__sinit = 0;
+var PathFindingInfo__sv_NULL_PATH_FINDING_INFO = 0;
+func PathFindingInfo__sget_NULL_PATH_FINDING_INFO() {
+    PathFindingInfo__clinit();
+    return PathFindingInfo__sv_NULL_PATH_FINDING_INFO;
+    return 0;
+}
+func PathFindingInfo__sset_NULL_PATH_FINDING_INFO(v) {
+    PathFindingInfo__clinit();
+    PathFindingInfo__sv_NULL_PATH_FINDING_INFO = v;
+    return v;
+    return 0;
+}
+func PathFindingInfo__clinit() {
+    if ((PathFindingInfo__sinit != 0)) {
+        return 0;
+    }
+    PathFindingInfo__sinit = 1;
+    Object__clinit();
+    PathFindingInfo__sv_NULL_PATH_FINDING_INFO = PathFindingInfo__new_3(PathFindingNodeCostInfoFactoryBase__sget_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE(), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+    return 0;
+    return 0;
+}
+func PathFindingInfo__initFields(this) {
+    PathFindingInfo__uset_pathFinder(this, GeographicPathFinderBase__sget_NULL_GEOGRAPHIC_PATH_FINDER_BASE());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func PathFindingInfo__init_3(this, p_pathFindingNodeCostInfoFactoryInterface, p_startPathFindingNodeList, p_endPathFindingNodeList) {
+    var l_pathFindingNodeCostInfoFactoryInterface = p_pathFindingNodeCostInfoFactoryInterface;
+    var l_startPathFindingNodeList = p_startPathFindingNodeList;
+    var l_endPathFindingNodeList = p_endPathFindingNodeList;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    PathFindingInfo__initFields(this);
+    PathFindingInfo__uset_pathFindingNodeCostInfoFactoryInterface(this, l_pathFindingNodeCostInfoFactoryInterface);
+    PathFindingInfo__uset_startPathFindingNodeList(this, l_startPathFindingNodeList);
+    PathFindingInfo__uset_endPathFindingNodeList(this, l_endPathFindingNodeList);
+    return 0;
+    return 0;
+}
+func PathFindingInfo__new_3(p_pathFindingNodeCostInfoFactoryInterface, p_startPathFindingNodeList, p_endPathFindingNodeList) {
+    PathFindingInfo__clinit();
+    var this = jnew(jcid_PathFindingInfo, jsize_PathFindingInfo);
+    PathFindingInfo__init_3(this, p_pathFindingNodeCostInfoFactoryInterface, p_startPathFindingNodeList, p_endPathFindingNodeList);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func PathFindingInfo__m_getStartPathFindingNodeList_0(this) {
+    return PathFindingInfo__uget_startPathFindingNodeList(this);
+    return 0;
+    return 0;
+}
+func PathFindingInfo__m_getEndPathFindingNodeList_0(this) {
+    return PathFindingInfo__uget_endPathFindingNodeList(this);
+    return 0;
+    return 0;
+}
+func PathFindingInfo__m_getPathFinder_0(this) {
+    return PathFindingInfo__uget_pathFinder(this);
+    return 0;
+    return 0;
+}
+func PathFindingInfo__m_addStartPathFindingNode_1__pO(this, p_startPathFindingNode) {
+    var l_startPathFindingNode = p_startPathFindingNode;
+    jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func PathFindingInfo__m_addEndPathFindingNode_1__pO(this, p_endPathFindingNode) {
+    var l_endPathFindingNode = p_endPathFindingNode;
+    jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func PathFindingInfo__m_setPathFinder_1__pO(this, p_pathFinder) {
+    var l_pathFinder = p_pathFinder;
+    PathFindingInfo__uset_pathFinder(this, l_pathFinder);
+    return 0;
+    return 0;
+}
+func PathFindingInfo__m_getPathFindingNodeCostInfoFactoryInterface_0(this) {
+    return PathFindingInfo__uget_pathFindingNodeCostInfoFactoryInterface(this);
+    return 0;
+    return 0;
+}
+

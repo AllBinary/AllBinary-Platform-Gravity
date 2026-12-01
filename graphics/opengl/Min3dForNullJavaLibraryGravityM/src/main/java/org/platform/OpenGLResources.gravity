@@ -1,0 +1,114 @@
+// Generated Code Do Not Modify
+// jpackage org.platform
+// jclass OpenGLResources extends Object
+var OpenGLResources__sinit = 0;
+var OpenGLResources__sv_instance = 0;
+func OpenGLResources__sget_instance() {
+    OpenGLResources__clinit();
+    return OpenGLResources__sv_instance;
+    return 0;
+}
+func OpenGLResources__sset_instance(v) {
+    OpenGLResources__clinit();
+    OpenGLResources__sv_instance = v;
+    return v;
+    return 0;
+}
+func OpenGLResources__clinit() {
+    if ((OpenGLResources__sinit != 0)) {
+        return 0;
+    }
+    OpenGLResources__sinit = 1;
+    Object__clinit();
+    OpenGLResources__sv_instance = OpenGLResources__new_0();
+    return 0;
+    return 0;
+}
+func OpenGLResources__initFields(this) {
+    return 0;
+    return 0;
+}
+func OpenGLResources__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return OpenGLResources__initFields(this);
+    return 0;
+}
+func OpenGLResources__new_0() {
+    OpenGLResources__clinit();
+    var this = jnew(jcid_OpenGLResources, jsize_OpenGLResources);
+    OpenGLResources__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func OpenGLResources__s_getInstance_0() {
+    OpenGLResources__clinit();
+    return OpenGLResources__sget_instance();
+    return 0;
+    return 0;
+}
+func OpenGLResources__m_init_0(this) {
+    return 0;
+    return 0;
+}
+func OpenGLResources__m_isExcluded_1__pS(this, p_name) {
+    var l_name = p_name;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func OpenGLResources__m_getIdentifier_3__pSSS(this, p_name, p_defType, p_defPackage) {
+    var l_name = p_name;
+    var l_defType = p_defType;
+    var l_defPackage = p_defPackage;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func OpenGLResources__m_openRawResource_1__pI(this, p_id) {
+    var l_id = p_id;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func OpenGLResources__m_openRawResourceFromName_1__pS(this, p_resourceName) {
+    var l_resourceName = p_resourceName;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func OpenGLResources__m_getResourceAsStream_1__pS(this, p_resourceName) {
+    var l_resourceName = p_resourceName;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func OpenGLResources__m_getPackageName_0(this) {
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

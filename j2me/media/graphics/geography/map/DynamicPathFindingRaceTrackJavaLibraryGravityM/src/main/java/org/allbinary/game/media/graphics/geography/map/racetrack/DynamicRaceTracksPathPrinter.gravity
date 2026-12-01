@@ -1,0 +1,114 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.media.graphics.geography.map.racetrack
+// jclass DynamicRaceTracksPathPrinter extends RaceTracksPathPrinter
+// jfield DynamicRaceTracksPathPrinter logUtil
+var DynamicRaceTracksPathPrinter__sinit = 0;
+func DynamicRaceTracksPathPrinter__clinit() {
+    if ((DynamicRaceTracksPathPrinter__sinit != 0)) {
+        return 0;
+    }
+    DynamicRaceTracksPathPrinter__sinit = 1;
+    RaceTracksPathPrinter__clinit();
+    return 0;
+    return 0;
+}
+func DynamicRaceTracksPathPrinter__initFields(this) {
+    DynamicRaceTracksPathPrinter__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func DynamicRaceTracksPathPrinter__init_0(this) {
+    RaceTracksPathPrinter__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return DynamicRaceTracksPathPrinter__initFields(this);
+    return 0;
+}
+func DynamicRaceTracksPathPrinter__new_0() {
+    DynamicRaceTracksPathPrinter__clinit();
+    var this = jnew(jcid_DynamicRaceTracksPathPrinter, jsize_DynamicRaceTracksPathPrinter);
+    DynamicRaceTracksPathPrinter__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI(this, p_raceTrackGeographicMapInterfaceFactoryInterface, p_pathFindingInfo, p_size) {
+    var l_raceTrackGeographicMapInterfaceFactoryInterface = p_raceTrackGeographicMapInterfaceFactoryInterface;
+    var l_pathFindingInfo = p_pathFindingInfo;
+    var l_size = p_size;
+    while (true) {
+        {
+            var l_index = 0;
+            var jfirst_N70585 = 1;
+            while (true) {
+                if ((!(jfirst_N70585 != 0))) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N70585 = 0;
+                if ((!(((l_index < l_size) ? 1 : 0) != 0))) {
+                    break;
+                }
+                var l_geographicMapInterface = jm_getTrackInstance_1__hU(l_raceTrackGeographicMapInterfaceFactoryInterface, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_index));
+                if ((jexc != 0)) {
+                    break;
+                }
+                var l_list = jm_createList_4__hOUOI(PathGenerator__s_getInstance_0(), l_geographicMapInterface, RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_pathFindingInfo, 10);
+                if ((jexc != 0)) {
+                    break;
+                }
+                jr_println(jr_concat(jr_str(jr_lit("jls_616355c730ec79db")), jr_strOfLong(l_index)));
+                if ((jexc != 0)) {
+                    break;
+                }
+                jm_printPaths_1__hO(this, l_list);
+                if ((jexc != 0)) {
+                    break;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc != 0) ? ((jr_catch(jcid_Exception)) != 0) : false)) {
+        var l_e = jexc;
+        jexc = 0;
+        var l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(DynamicRaceTracksPathPrinter__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_616355c730ec79db"] = [84, 114, 97, 99, 107, 32];
+

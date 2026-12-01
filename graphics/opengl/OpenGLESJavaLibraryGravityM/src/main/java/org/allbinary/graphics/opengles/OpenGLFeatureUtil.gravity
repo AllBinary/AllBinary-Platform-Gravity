@@ -1,0 +1,92 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.opengles
+// jclass OpenGLFeatureUtil extends Object
+// jfield OpenGLFeatureUtil anyThreed
+var OpenGLFeatureUtil__sinit = 0;
+var OpenGLFeatureUtil__sv_instance = 0;
+func OpenGLFeatureUtil__sget_instance() {
+    OpenGLFeatureUtil__clinit();
+    return OpenGLFeatureUtil__sv_instance;
+    return 0;
+}
+func OpenGLFeatureUtil__sset_instance(v) {
+    OpenGLFeatureUtil__clinit();
+    OpenGLFeatureUtil__sv_instance = v;
+    return v;
+    return 0;
+}
+func OpenGLFeatureUtil__clinit() {
+    if ((OpenGLFeatureUtil__sinit != 0)) {
+        return 0;
+    }
+    OpenGLFeatureUtil__sinit = 1;
+    Object__clinit();
+    OpenGLFeatureUtil__sv_instance = OpenGLFeatureUtil__new_0();
+    return 0;
+    return 0;
+}
+func OpenGLFeatureUtil__initFields(this) {
+    return 0;
+    return 0;
+}
+func OpenGLFeatureUtil__s_getInstance_0() {
+    OpenGLFeatureUtil__clinit();
+    return OpenGLFeatureUtil__sget_instance();
+    return 0;
+    return 0;
+}
+func OpenGLFeatureUtil__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    OpenGLFeatureUtil__initFields(this);
+    var l_openGLConfiguration = OpenGLConfiguration__s_getInstance_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_features = Features__s_getInstance_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    OpenGLFeatureUtil__uset_anyThreed(this, (((jm_isOpenGL_0(l_openGLConfiguration) != 0) ? (((((jm_isFeature_1__hU(l_features, jgetf_OPENGL_2D_AND_3D(l_openGLFeatureFactory)) != 0) ? true : (jm_isFeature_1__hU(l_features, jgetf_OPENGL_3D(l_openGLFeatureFactory)) != 0)) ? 1 : 0)) != 0) : false) ? 1 : 0));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func OpenGLFeatureUtil__new_0() {
+    OpenGLFeatureUtil__clinit();
+    var this = jnew(jcid_OpenGLFeatureUtil, jsize_OpenGLFeatureUtil);
+    OpenGLFeatureUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func OpenGLFeatureUtil__m_isAnyThreed_0(this) {
+    return OpenGLFeatureUtil__uget_anyThreed(this);
+    return 0;
+    return 0;
+}
+

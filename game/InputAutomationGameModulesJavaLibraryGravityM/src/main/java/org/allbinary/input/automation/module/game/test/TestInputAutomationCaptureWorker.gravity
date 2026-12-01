@@ -1,0 +1,188 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.automation.module.game.test
+// jclass TestInputAutomationCaptureWorker extends AbstractInputAutomationWorker
+// jfield TestInputAutomationCaptureWorker logUtil genericProfileActions MESSAGE PROCESS_DATA_WORKER_RESULTS IMAGE_AVAILABLE_SO_PROCESSING IMAGE_NOT_AVAILABLE
+var TestInputAutomationCaptureWorker__sinit = 0;
+func TestInputAutomationCaptureWorker__clinit() {
+    if ((TestInputAutomationCaptureWorker__sinit != 0)) {
+        return 0;
+    }
+    TestInputAutomationCaptureWorker__sinit = 1;
+    AbstractInputAutomationWorker__clinit();
+    return 0;
+    return 0;
+}
+func TestInputAutomationCaptureWorker__initFields(this) {
+    TestInputAutomationCaptureWorker__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TestInputAutomationCaptureWorker__uset_MESSAGE(this, jr_str(jr_lit("jls_a287b099eaa8ccac")));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TestInputAutomationCaptureWorker__uset_PROCESS_DATA_WORKER_RESULTS(this, jr_str(jr_lit("jls_83ce7b29d55d16f0")));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TestInputAutomationCaptureWorker__uset_IMAGE_AVAILABLE_SO_PROCESSING(this, jr_str(jr_lit("jls_6924fff1640c0dcc")));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TestInputAutomationCaptureWorker__uset_IMAGE_NOT_AVAILABLE(this, jr_str(jr_lit("jls_eed5a31ab55e3ec4")));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func TestInputAutomationCaptureWorker__init_4(this, p_inputAutomationActionInterface, p_genericProfileActions, p_imageComparatorConstraintsInterface, p_motionRectangleConstraintsInterface) {
+    var l_inputAutomationActionInterface = p_inputAutomationActionInterface;
+    var l_genericProfileActions = p_genericProfileActions;
+    var l_imageComparatorConstraintsInterface = p_imageComparatorConstraintsInterface;
+    var l_motionRectangleConstraintsInterface = p_motionRectangleConstraintsInterface;
+    AbstractInputAutomationWorker__init_1(this, l_inputAutomationActionInterface);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TestInputAutomationCaptureWorker__initFields(this);
+    jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_MESSAGE(this), this, jgetf_CONSTRUCTOR(TestInputAutomationCaptureWorker__uget_commonStrings(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_setGenericProfileActions_1__hO(this, l_genericProfileActions);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func TestInputAutomationCaptureWorker__new_4(p_inputAutomationActionInterface, p_genericProfileActions, p_imageComparatorConstraintsInterface, p_motionRectangleConstraintsInterface) {
+    TestInputAutomationCaptureWorker__clinit();
+    var this = jnew(jcid_TestInputAutomationCaptureWorker, jsize_TestInputAutomationCaptureWorker);
+    TestInputAutomationCaptureWorker__init_4(this, p_inputAutomationActionInterface, p_genericProfileActions, p_imageComparatorConstraintsInterface, p_motionRectangleConstraintsInterface);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func TestInputAutomationCaptureWorker__m_processDataWorkerResults_0(this) {
+    var l_cacheInterface = CapturedBufferedImagesCacheSingleton__s_getInstance_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if ((((jm_size_0(jm_keySet_0(l_cacheInterface)) > 0) ? 1 : 0) != 0)) {
+        jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_AVAILABLE_SO_PROCESSING(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        var l_anyType = jr_aget(jm_toArray_0(jm_keySet_0(l_cacheInterface)), 0);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        var l_hashMap = jm_getHashMap_0(jm_getGenericProfileActions_0(this));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        var l_set = jm_keySet_0(l_hashMap);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        var l_actionNameArray = jm_toArray_0(l_set);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        var l_size = jr_alen(l_actionNameArray);
+        {
+            var l_index = 0;
+            var jfirst_N71987 = 1;
+            while (true) {
+                if ((!(jfirst_N71987 != 0))) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N71987 = 0;
+                if ((!(((l_index < l_size) ? 1 : 0) != 0))) {
+                    break;
+                }
+                var l_actionNameString = jr_aget(l_actionNameArray, l_index);
+                if ((jexc != 0)) {
+                    break;
+                }
+                var l_genericProfileAction = jm_get_1__hS(l_hashMap, l_actionNameString);
+                if ((jexc != 0)) {
+                    break;
+                }
+                var l_genericProfileActionScript = jm_getGenericProfileActionScript_0(l_genericProfileAction);
+                if ((jexc != 0)) {
+                    break;
+                }
+                var l_vector = jm_getProfileActionConditionInterfaceVector_0(l_genericProfileActionScript);
+                if ((jexc != 0)) {
+                    break;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_get_1__hO(l_cacheInterface, l_anyType);
+        if ((jexc != 0)) {
+            return 0;
+        }
+    } else {
+        jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_NOT_AVAILABLE(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+}
+func TestInputAutomationCaptureWorker__m_process_0(this) {
+    jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), jgetf_START(TestInputAutomationCaptureWorker__uget_commonStrings(this)), this, jgetf_PROCESS(TestInputAutomationCaptureWorker__uget_commonStrings(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_startDataWorkers_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_processDataWorkerResults_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func TestInputAutomationCaptureWorker__m_getGenericProfileActions_0(this) {
+    return TestInputAutomationCaptureWorker__uget_genericProfileActions(this);
+    return 0;
+    return 0;
+}
+func TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO(this, p_genericProfileActions) {
+    var l_genericProfileActions = p_genericProfileActions;
+    TestInputAutomationCaptureWorker__uset_genericProfileActions(this, l_genericProfileActions);
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_a287b099eaa8ccac"] = [71, 101, 110, 101, 114, 105, 99, 73, 110, 112, 117, 116, 65, 117, 116, 111, 109, 97, 116, 105, 111, 110, 67, 97, 112, 116, 117, 114, 101, 87, 111, 114, 107, 101, 114];
+jlsc["jls_83ce7b29d55d16f0"] = [112, 114, 111, 99, 101, 115, 115, 68, 97, 116, 97, 87, 111, 114, 107, 101, 114, 82, 101, 115, 117, 108, 116, 115];
+jlsc["jls_6924fff1640c0dcc"] = [73, 109, 97, 103, 101, 32, 65, 118, 97, 105, 108, 97, 98, 108, 101, 32, 115, 111, 32, 112, 114, 111, 99, 101, 115, 115, 105, 110, 103];
+jlsc["jls_eed5a31ab55e3ec4"] = [73, 109, 97, 103, 101, 32, 78, 111, 116, 32, 65, 118, 97, 105, 108, 97, 98, 108, 101];
+

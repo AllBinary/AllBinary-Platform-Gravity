@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPGravity</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPGravity</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryGravityP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryGravityM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryGravityM</module>        
+
+        <module>../data/DataTableInterfacesGravityM</module>
+        
+        <module>../QueueJavaLibraryGravityM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryGravityM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryGravityM</module>
+
+        <module>../JavaUtilLibraryGravityM</module>
+        <module>../NullInitInfoJavaLibraryGravityM</module>        
+        <module>../InitInfoJavaLibraryGravityM</module>
+        <module>../PreLoaderHttpJavaLibraryGravityM</module>
+        
+        <module>../TagsBaseJavaLibraryGravityM</module>
+        <module>../CustomLoaderJavaLibraryGravityM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryGravityM</module>
+        <module>../logic/data/file/FileJavaLibraryGravityM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryGravityM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryGravityM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryGravityM</module>
+
+        <module>../VisualStyleJavaLibraryGravityM</module>
+
+        <module>../ConfigurationJavaLibraryGravityM</module>
+
+        <module>../VisualTransformBaseJavaLibraryGravityM</module>
+
+        <module>../CategoryBaseJavaLibraryGravityM</module>
+        <module>../CategoryJavaLibraryGravityM</module>
+
+        <module>../UserJavaLibraryGravityM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryGravityM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryGravityM</module>
+        <module>../PaymentGatewayJavaLibraryGravityM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryGravityM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryGravityM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryGravityM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryGravityM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryGravityM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryGravityM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryGravityM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryGravityM</module>
+        <module>../data/EntityVisualTransformJavaLibraryGravityM</module>
+        <module>../data/EntityUserJavaLibraryGravityM</module>
+        <module>../data/EntityWorkflowJavaLibraryGravityM</module>
+
+        <module>../SMTPConfigurationJavaLibraryGravityM</module>
+        <module>../SMTPBaseJavaLibraryGravityM</module>
+
+        <module>../VisualTransformJavaLibraryGravityM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryGravityM</module>
+        <module>../GatewayJavaLibraryGravityM</module>
+        
+        <module>../WorkflowBaseJavaLibraryGravityM</module>
+        <module>../WorkflowJavaLibraryGravityM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryGravityM</module>
+        <module>../BlisketPreVOJavaLibraryGravityM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryGravityM</module>
+
+        <module>../UserCommerceJavaLibraryGravityM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryGravityM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryGravityM</module>
+        <module>../BlisketBaseJavaLibraryGravityM</module>
+
+        <module>../logging/LoggingGAEAllGravityM</module>
+        <module>../BlisketJavaLibraryGravityM</module>
+        
+    </modules>
+
+</project>
+

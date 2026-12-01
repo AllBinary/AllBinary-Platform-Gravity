@@ -1,0 +1,74 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.opengles
+// jclass OpenGLVUtilBase extends Object
+var OpenGLVUtilBase__sinit = 0;
+func OpenGLVUtilBase__clinit() {
+    if ((OpenGLVUtilBase__sinit != 0)) {
+        return 0;
+    }
+    OpenGLVUtilBase__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+func OpenGLVUtilBase__initFields(this) {
+    return 0;
+    return 0;
+}
+func OpenGLVUtilBase__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return OpenGLVUtilBase__initFields(this);
+    return 0;
+}
+func OpenGLVUtilBase__new_0() {
+    OpenGLVUtilBase__clinit();
+    var this = jnew(jcid_OpenGLVUtilBase, jsize_OpenGLVUtilBase);
+    OpenGLVUtilBase__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func OpenGLVUtilBase__m_glTexEnvix_4__pOIII(this, p_gl, p_target, p_pname, p_param) {
+    var l_gl = p_gl;
+    var l_target = p_target;
+    var l_pname = p_pname;
+    var l_param = p_param;
+    return 0;
+    return 0;
+}
+func OpenGLVUtilBase__m_glTexParameterix_4__pOIII(this, p_gl, p_target, p_pname, p_param) {
+    var l_gl = p_gl;
+    var l_target = p_target;
+    var l_pname = p_pname;
+    var l_param = p_param;
+    return 0;
+    return 0;
+}
+func OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ(this, p_gl, p_textureId, p_target, p_generateMipMap) {
+    var l_gl = p_gl;
+    var l_textureId = p_textureId;
+    var l_target = p_target;
+    var l_generateMipMap = p_generateMipMap;
+    return 0;
+    return 0;
+}
+

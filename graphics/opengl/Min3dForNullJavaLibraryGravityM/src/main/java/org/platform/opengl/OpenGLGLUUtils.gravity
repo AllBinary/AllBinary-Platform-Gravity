@@ -1,0 +1,97 @@
+// Generated Code Do Not Modify
+// jpackage org.platform.opengl
+// jclass OpenGLGLUUtils extends Object
+var OpenGLGLUUtils__sinit = 0;
+var OpenGLGLUUtils__sv_instance = 0;
+func OpenGLGLUUtils__sget_instance() {
+    OpenGLGLUUtils__clinit();
+    return OpenGLGLUUtils__sv_instance;
+    return 0;
+}
+func OpenGLGLUUtils__sset_instance(v) {
+    OpenGLGLUUtils__clinit();
+    OpenGLGLUUtils__sv_instance = v;
+    return v;
+    return 0;
+}
+func OpenGLGLUUtils__clinit() {
+    if ((OpenGLGLUUtils__sinit != 0)) {
+        return 0;
+    }
+    OpenGLGLUUtils__sinit = 1;
+    Object__clinit();
+    OpenGLGLUUtils__sv_instance = OpenGLGLUUtils__new_0();
+    return 0;
+    return 0;
+}
+func OpenGLGLUUtils__initFields(this) {
+    return 0;
+    return 0;
+}
+func OpenGLGLUUtils__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return OpenGLGLUUtils__initFields(this);
+    return 0;
+}
+func OpenGLGLUUtils__new_0() {
+    OpenGLGLUUtils__clinit();
+    var this = jnew(jcid_OpenGLGLUUtils, jsize_OpenGLGLUUtils);
+    OpenGLGLUUtils__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func OpenGLGLUUtils__s_getInstance_0() {
+    OpenGLGLUUtils__clinit();
+    return OpenGLGLUUtils__sget_instance();
+    return 0;
+    return 0;
+}
+func OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(this, p_bmp, p_flip) {
+    var l_bmp = p_bmp;
+    var l_flip = p_flip;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_openGLESImage, p_border, p_flip) {
+    var l_gl = p_gl;
+    var l_glVersion = p_glVersion;
+    var l_target = p_target;
+    var l_level = p_level;
+    var l_generateMipMap = p_generateMipMap;
+    var l_openGLESImage = p_openGLESImage;
+    var l_border = p_border;
+    var l_flip = p_flip;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_bitmap, p_border, p_flip) {
+    var l_gl = p_gl;
+    var l_glVersion = p_glVersion;
+    var l_target = p_target;
+    var l_level = p_level;
+    var l_generateMipMap = p_generateMipMap;
+    var l_bitmap = p_bitmap;
+    var l_border = p_border;
+    var l_flip = p_flip;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

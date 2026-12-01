@@ -1,0 +1,284 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.animation.compound
+// jclass AutoCompoundRotationAnimation extends RotationAnimation implements CompoundAnimationInterface
+// jfield AutoCompoundRotationAnimation animationInterfaceArray
+var AutoCompoundRotationAnimation__sinit = 0;
+func AutoCompoundRotationAnimation__clinit() {
+    if ((AutoCompoundRotationAnimation__sinit != 0)) {
+        return 0;
+    }
+    AutoCompoundRotationAnimation__sinit = 1;
+    RotationAnimation__clinit();
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__initFields(this) {
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__init_2(this, p_animationInterfaceArray, p_animationBehavior) {
+    var l_animationInterfaceArray = p_animationInterfaceArray;
+    var l_animationBehavior = p_animationBehavior;
+    RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), l_animationBehavior);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AutoCompoundRotationAnimation__initFields(this);
+    AutoCompoundRotationAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray);
+    AutoCompoundRotationAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__new_2(p_animationInterfaceArray, p_animationBehavior) {
+    AutoCompoundRotationAnimation__clinit();
+    var this = jnew(jcid_AutoCompoundRotationAnimation, jsize_AutoCompoundRotationAnimation);
+    AutoCompoundRotationAnimation__init_2(this, p_animationInterfaceArray, p_animationBehavior);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_setFrame_1__pI(this, p_index) {
+    var l_index = p_index;
+    jm_setFrame_1__hI(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_index);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_getFrame_0(this) {
+    return jm_getFrame_0(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))));
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_getAnimationSize_0(this) {
+    return jm_getAnimationSize_0(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))));
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_getSize_0(this) {
+    return jm_getSize_0(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))));
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_previousFrame_0(this) {
+    jm_previous_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_previousFrame_0(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_nextFrame_0(this) {
+    jm_next_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_nextFrame_0(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_previousRotation_0(this) {
+    jm_previousRotation_0(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_nextRotation_0(this) {
+    jm_nextRotation_0(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_setSequence_1__pA(this, p_sequence) {
+    var l_sequence = p_sequence;
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_getSequence_0(this) {
+    return PrimitiveIntUtil__s_getArrayInstance_0();
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y) {
+    var l_graphics = p_graphics;
+    var l_x = p_x;
+    var l_y = p_y;
+    jm_paintXY_3__hOII(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(this, p_graphics, p_x, p_y, p_z) {
+    var l_graphics = p_graphics;
+    var l_x = p_x;
+    var l_y = p_y;
+    var l_z = p_z;
+    jm_paintThreedXYZ_4__hOIII(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_getCurrentAnimation_0(this) {
+    return jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this)));
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_nextAnimation_0(this) {
+    var l_frame = jm_getFrame_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_next_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_setFrame_1__hI(this, l_frame);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_previousAnimation_0(this) {
+    var l_frame = jm_getFrame_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_previous_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_setFrame_1__hI(this, l_frame);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_setAnimation_1__pI(this, p_index) {
+    var l_index = p_index;
+    var l_frame = jm_getFrame_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_setIndex_1__hI(AutoCompoundRotationAnimation__uget_circularIndexUtil(this), l_index);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_setFrame_1__hI(this, l_frame);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO(this, p_direction) {
+    var l_direction = p_direction;
+    jm_setFrameByDirection_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_direction);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO(this, p_angle) {
+    var l_angle = p_angle;
+    jm_setFrameToAngle_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_angle);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO(this, p_newAngle) {
+    var l_newAngle = p_newAngle;
+    jm_adjustFrame_1__hI(this, jm_getValue_0(l_newAngle));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_adjustFrame_1__pI(this, p_angle) {
+    var l_angle = p_angle;
+    jm_adjustFrame_1__hI(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_angle);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_getAngleInfoP_0(this) {
+    return jm_getAngleInfoP_0(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))));
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_getAnimationInterfaceArray_0(this) {
+    return AutoCompoundRotationAnimation__uget_animationInterfaceArray(this);
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA(this, p_animationInterfaceArray) {
+    var l_animationInterfaceArray = p_animationInterfaceArray;
+    AutoCompoundRotationAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray);
+    return 0;
+    return 0;
+}
+func AutoCompoundRotationAnimation__m_set_1__pO(this, p_gl) {
+    var l_gl = p_gl;
+    {
+        var l_index = [jr_alen(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this))];
+        var jfirst_N71643 = 1;
+        while (true) {
+            jfirst_N71643 = 0;
+            if ((!(((jr_predec(l_index) >= 0) ? 1 : 0) != 0))) {
+                break;
+            }
+            jm_set_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index[0]), l_gl);
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

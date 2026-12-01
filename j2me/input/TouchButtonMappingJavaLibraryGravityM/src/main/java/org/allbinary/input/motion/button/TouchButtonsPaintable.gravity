@@ -1,0 +1,122 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.motion.button
+// jclass TouchButtonsPaintable extends Paintable
+// jfield TouchButtonsPaintable foregroundBasicColor foregroundColor basicSetColorUtil touchButtonFactory
+var TouchButtonsPaintable__sinit = 0;
+func TouchButtonsPaintable__clinit() {
+    if ((TouchButtonsPaintable__sinit != 0)) {
+        return 0;
+    }
+    TouchButtonsPaintable__sinit = 1;
+    Paintable__clinit();
+    return 0;
+    return 0;
+}
+func TouchButtonsPaintable__initFields(this) {
+    TouchButtonsPaintable__uset_basicSetColorUtil(this, BasicColorSetUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchButtonsPaintable__uset_touchButtonFactory(this, TouchButtonFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func TouchButtonsPaintable__init_1(this, p_basicColor) {
+    var l_basicColor = p_basicColor;
+    Paintable__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchButtonsPaintable__initFields(this);
+    TouchButtonsPaintable__uset_foregroundBasicColor(this, l_basicColor);
+    TouchButtonsPaintable__uset_foregroundColor(this, jm_intValue_0(l_basicColor));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func TouchButtonsPaintable__new_1(p_basicColor) {
+    TouchButtonsPaintable__clinit();
+    var this = jnew(jcid_TouchButtonsPaintable, jsize_TouchButtonsPaintable);
+    TouchButtonsPaintable__init_1(this, p_basicColor);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func TouchButtonsPaintable__m_paint_1__pO(this, p_graphics) {
+    var l_graphics = p_graphics;
+    var l_list = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_setBasicColorP3_3__hOOI(TouchButtonsPaintable__uget_basicSetColorUtil(this), l_graphics, TouchButtonsPaintable__uget_foregroundBasicColor(this), TouchButtonsPaintable__uget_foregroundColor(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    var l_touchButton = 0;
+    {
+        var l_index = [jm_size_0(l_list)];
+        var jfirst_N68955 = 1;
+        while (true) {
+            jfirst_N68955 = 0;
+            if ((!(((jr_predec(l_index) >= 0) ? 1 : 0) != 0))) {
+                break;
+            }
+            l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index[0]);
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_paint_1__hO(l_touchButton, l_graphics);
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    {
+        var l_index = [jm_size_0(l_list)];
+        var jfirst_N69114 = 1;
+        while (true) {
+            jfirst_N69114 = 0;
+            if ((!(((jr_predec(l_index) >= 0) ? 1 : 0) != 0))) {
+                break;
+            }
+            l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index[0]);
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_paintHint_1__hO(l_touchButton, l_graphics);
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

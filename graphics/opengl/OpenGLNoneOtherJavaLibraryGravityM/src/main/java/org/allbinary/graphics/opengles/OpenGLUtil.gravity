@@ -1,0 +1,70 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.opengles
+// jclass OpenGLUtil extends Object
+var OpenGLUtil__sinit = 0;
+var OpenGLUtil__sv_instance = 0;
+func OpenGLUtil__sget_instance() {
+    OpenGLUtil__clinit();
+    return OpenGLUtil__sv_instance;
+    return 0;
+}
+func OpenGLUtil__sset_instance(v) {
+    OpenGLUtil__clinit();
+    OpenGLUtil__sv_instance = v;
+    return v;
+    return 0;
+}
+func OpenGLUtil__clinit() {
+    if ((OpenGLUtil__sinit != 0)) {
+        return 0;
+    }
+    OpenGLUtil__sinit = 1;
+    Object__clinit();
+    OpenGLUtil__sv_instance = OpenGLUtil__new_0();
+    return 0;
+    return 0;
+}
+func OpenGLUtil__initFields(this) {
+    return 0;
+    return 0;
+}
+func OpenGLUtil__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return OpenGLUtil__initFields(this);
+    return 0;
+}
+func OpenGLUtil__new_0() {
+    OpenGLUtil__clinit();
+    var this = jnew(jcid_OpenGLUtil, jsize_OpenGLUtil);
+    OpenGLUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func OpenGLUtil__s_getInstance_0() {
+    OpenGLUtil__clinit();
+    return OpenGLUtil__sget_instance();
+    return 0;
+    return 0;
+}
+func OpenGLUtil__m_addImage_1__pO(this, p_image) {
+    var l_image = p_image;
+    return l_image;
+    return 0;
+    return 0;
+}
+func OpenGLUtil__m_clear_0(this) {
+    return 0;
+    return 0;
+}
+func OpenGLUtil__m_addRunnable_1__pO(this, p_runnable) {
+    var l_runnable = p_runnable;
+    return 0;
+    return 0;
+}
+

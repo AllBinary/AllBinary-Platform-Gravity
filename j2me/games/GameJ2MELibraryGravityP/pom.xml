@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMGravity</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMGravity</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryGravityM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryGravityM</module>
+        <!--
+        <module>../../../../working_thirdpartygravity/security/BouncyCastleDESJavaLibraryGravityM</module>
+        <module>../../../../working_thirdpartygravity/communication/XmlRpc/XmlRpcJavaLibraryGravityM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryGravityM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryGravityM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryGravityM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryGravityM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryGravityM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryGravityM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryGravityM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryGravityM</module>
+
+        <module>../../DebugJavaLibraryGravityM</module>             
+        <module>../../ResourceLibraryGravityM</module>
+        <module>../../ResourceJ2MEJavaLibraryGravityM</module>
+        <!--<module>../../AndroidResourceLibraryGravityM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryGravityM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryGravityM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryGravityM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryGravityM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryGravityM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryGravityM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryGravityM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryGravityM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryGravityM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryGravityM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryGravityM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryGravityM</module>
+
+        <module>../../games/GameInputLibraryGravityM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryGravityM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryGravityM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryGravityM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryGravityM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryGravityM</module>   
+        <module>../../games/GameConfigurationJavaLibraryGravityM</module>
+
+        <module>../../games/GameIntermissionLibraryGravityM</module>
+
+        <module>../../GroupLibraryGravityM</module>
+
+        <module>../../input/NoSensorJavaLibraryGravityM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryGravityM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryGravityM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryGravityM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryGravityM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryGravityM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryGravityM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryGravityM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryGravityM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryGravityM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryGravityM</module>
+        <module>../../input/MotionGestureJavaLibraryGravityM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryGravityM</module>
+
+        <module>../../games/GameInputPersistanceLibraryGravityM</module>
+        <module>../../games/GameInputNoPersistanceLibraryGravityM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryGravityM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryGravityM</module>
+        <module>../../input/NoGyroSensorJavaLibraryGravityM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryGravityM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryGravityM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryGravityM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryGravityM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryGravityM</module>
+        <module>../../media/sound/SoundJ2MELibraryGravityM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryGravityM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryGravityM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryGravityM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryGravityM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryGravityM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryGravityM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryGravityM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryGravityM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryGravityM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryGravityM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryGravityM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryGravityM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryGravityM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryGravityM</module>
+        <module>../../games/GameResourceJavaLibraryGravityM</module>
+        <module>../../games/GameSoundsJavaLibraryGravityM</module>
+
+        <module>../../input/TouchInputLibraryGravityP</module>
+
+        <module>../../media/MediaDataGravityM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryGravityM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryGravityM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryGravityM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryGravityM</module>
+
+        <module>../../FullScreenNoneJavaLibraryGravityM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryGravityM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryGravityM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryGravityM</module>
+
+        <module>../../lib/TrigJ2MELibraryGravityM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryGravityM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryGravityM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryGravityM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryGravityM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryGravityM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryGravityM</module>
+
+        <module>../GameNotificationJavaLibraryGravityM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryGravityM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryGravityM</module>
+        <module>../SWTJavaLibraryGravityM</module>
+        <module>../GameJ2MELibraryGravityM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOGravityM</module>
+        -->
+    
+    </modules>
+
+</project>
+

@@ -1,0 +1,59 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.opengles.shader
+// jclass UniformLightColorOpenGLProcessor extends OpenGLObject3dProcessor
+var UniformLightColorOpenGLProcessor__sinit = 0;
+func UniformLightColorOpenGLProcessor__clinit() {
+    if ((UniformLightColorOpenGLProcessor__sinit != 0)) {
+        return 0;
+    }
+    UniformLightColorOpenGLProcessor__sinit = 1;
+    OpenGLObject3dProcessor__clinit();
+    return 0;
+    return 0;
+}
+func UniformLightColorOpenGLProcessor__initFields(this) {
+    return 0;
+    return 0;
+}
+func UniformLightColorOpenGLProcessor__init_2(this, p_shaderComposite, p_handleIndex) {
+    var l_shaderComposite = p_shaderComposite;
+    var l_handleIndex = p_handleIndex;
+    OpenGLObject3dProcessor__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UniformLightColorOpenGLProcessor__initFields(this);
+    return 0;
+    return 0;
+}
+func UniformLightColorOpenGLProcessor__new_2(p_shaderComposite, p_handleIndex) {
+    UniformLightColorOpenGLProcessor__clinit();
+    var this = jnew(jcid_UniformLightColorOpenGLProcessor, jsize_UniformLightColorOpenGLProcessor);
+    UniformLightColorOpenGLProcessor__init_2(this, p_shaderComposite, p_handleIndex);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func UniformLightColorOpenGLProcessor__m_process_2__pOO(this, p_gl, p_unused) {
+    var l_gl = p_gl;
+    var l_unused = p_unused;
+    return 0;
+    return 0;
+}
+

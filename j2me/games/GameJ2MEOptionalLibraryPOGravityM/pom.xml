@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMGravity</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMGravity</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryGravityM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryGravityM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryGravityM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryGravityM</module>
+                <module>../../games/GameScoresLocalLibraryGravityM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryGravityM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryGravityM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryGravityM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryGravityM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryGravityM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryGravityM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryGravityM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryGravityM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryGravityM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workgravity/j2me/media/graphics/FormJMEJavaLibraryGravityM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workgravity/j2me/media/graphics/FormJSEJavaLibraryGravityM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryGravityM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryGravityM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryGravityM</module>-->
+
+        <!--
+                <module>../../../../workgravity/j2me/ScreenCaptureAndroidJavaLibraryGravityM</module>
+        -->
+    </modules>
+
+</project>
+

@@ -1,0 +1,105 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.log
+// jclass LogUtil extends Object
+var LogUtil__sinit = 0;
+var LogUtil__sv_instance = 0;
+func LogUtil__sget_instance() {
+    LogUtil__clinit();
+    return LogUtil__sv_instance;
+    return 0;
+}
+func LogUtil__sset_instance(v) {
+    LogUtil__clinit();
+    LogUtil__sv_instance = v;
+    return v;
+    return 0;
+}
+func LogUtil__clinit() {
+    if ((LogUtil__sinit != 0)) {
+        return 0;
+    }
+    LogUtil__sinit = 1;
+    Object__clinit();
+    LogUtil__sv_instance = LogUtil__new_0();
+    return 0;
+    return 0;
+}
+func LogUtil__initFields(this) {
+    return 0;
+    return 0;
+}
+func LogUtil__s_getInstance_0() {
+    LogUtil__clinit();
+    return LogUtil__sget_instance();
+    return 0;
+    return 0;
+}
+func LogUtil__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    LogUtil__initFields(this);
+    return 0;
+    return 0;
+}
+func LogUtil__new_0() {
+    LogUtil__clinit();
+    var this = jnew(jcid_LogUtil, jsize_LogUtil);
+    LogUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func LogUtil__m_putL_1__pO(this, p_log) {
+    var l_log = p_log;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func LogUtil__m_putF_3__pSOS(this, p_specialMessage, p_anyType, p_functionName) {
+    var l_specialMessage = p_specialMessage;
+    var l_anyType = p_anyType;
+    var l_functionName = p_functionName;
+    return 0;
+    return 0;
+}
+func LogUtil__m_putFS_3__pSSS(this, p_specialMessage, p_className, p_functionName) {
+    var l_specialMessage = p_specialMessage;
+    var l_className = p_className;
+    var l_functionName = p_functionName;
+    return 0;
+    return 0;
+}
+func LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p_exception) {
+    var l_specialMessage = p_specialMessage;
+    var l_anyType = p_anyType;
+    var l_functionName = p_functionName;
+    var l_exception = p_exception;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

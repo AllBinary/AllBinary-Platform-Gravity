@@ -1,0 +1,36 @@
+// Generated Code Do Not Modify
+// jpackage java.lang
+// jclass Deprecated extends Object
+var Deprecated__sinit = 0;
+func Deprecated__clinit() {
+    if ((Deprecated__sinit != 0)) {
+        return 0;
+    }
+    Deprecated__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+func Deprecated__initFields(this) {
+    return 0;
+    return 0;
+}
+func Deprecated__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return Deprecated__initFields(this);
+    return 0;
+}
+func Deprecated__new_0() {
+    Deprecated__clinit();
+    var this = jnew(jcid_Deprecated, jsize_Deprecated);
+    Deprecated__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+

@@ -1,0 +1,85 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.thread
+// jclass ThreadObjectUtil extends Object
+// jfield ThreadObjectUtil NULL_PRIORITY_RUNNABLE
+var ThreadObjectUtil__sinit = 0;
+var ThreadObjectUtil__sv_instance = 0;
+func ThreadObjectUtil__sget_instance() {
+    ThreadObjectUtil__clinit();
+    return ThreadObjectUtil__sv_instance;
+    return 0;
+}
+func ThreadObjectUtil__sset_instance(v) {
+    ThreadObjectUtil__clinit();
+    ThreadObjectUtil__sv_instance = v;
+    return v;
+    return 0;
+}
+func ThreadObjectUtil__clinit() {
+    if ((ThreadObjectUtil__sinit != 0)) {
+        return 0;
+    }
+    ThreadObjectUtil__sinit = 1;
+    Object__clinit();
+    ThreadObjectUtil__sv_instance = ThreadObjectUtil__new_0();
+    return 0;
+    return 0;
+}
+func ThreadObjectUtil__initFields(this) {
+    ThreadObjectUtil__uset_NULL_PRIORITY_RUNNABLE(this, NullPriorityRunnable__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+func ThreadObjectUtil__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return ThreadObjectUtil__initFields(this);
+    return 0;
+}
+func ThreadObjectUtil__new_0() {
+    ThreadObjectUtil__clinit();
+    var this = jnew(jcid_ThreadObjectUtil, jsize_ThreadObjectUtil);
+    ThreadObjectUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+func ThreadObjectUtil__s_getInstance_0() {
+    ThreadObjectUtil__clinit();
+    return ThreadObjectUtil__sget_instance();
+    return 0;
+    return 0;
+}
+func ThreadObjectUtil__m_notifyObject_1__pO(this, p_anyType) {
+    var l_anyType = p_anyType;
+    return 0;
+    return 0;
+}
+func ThreadObjectUtil__m_waitObject_1__pO(this, p_anyType) {
+    var l_anyType = p_anyType;
+    return 0;
+    return 0;
+}
+func ThreadObjectUtil__m_waitObjectFor_2__pOL(this, p_anyType, p_delay) {
+    var l_anyType = p_anyType;
+    var l_delay = p_delay;
+    return 0;
+    return 0;
+}
+func ThreadObjectUtil__m_processThread_1__pO(this, p_runnable) {
+    var l_runnable = p_runnable;
+    jm_run_0(l_runnable);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+
